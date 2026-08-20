@@ -5,7 +5,7 @@
     $stmt->execute([
         ':title' => $TITLE,
         ':description' => $DESCRIPTION,
-        ':date' => $DATE
+        ':date' => $DATE,
     ]);
 
     header('Location:' . BASE_URL . '/');
