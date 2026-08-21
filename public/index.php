@@ -139,7 +139,7 @@
                         <th scope="col">Título</th>
                         <th scope="col">Descrição</th>
                         <th scope="col">Data</th>
-                        <th scope="col" class="text-end">Ações</th>
+                        <th scope="col">Ações</th>
                     </tr>
                 </thead>
                 <tbody>
@@ -148,7 +148,10 @@
                             <td class="fw-semibold text-dark" data-label="Título"><a class="meeting-link" href="<?= BASE_URL ?>/reuniao/<?= (int) $meeting['id'] ?>"><?= htmlspecialchars($meeting['title'], ENT_QUOTES, 'UTF-8') ?></a></td>
                             <td class="text-secondary" data-label="Descrição"><?= htmlspecialchars($meeting['description'], ENT_QUOTES, 'UTF-8') ?></td>
                             <td data-label="Data"><span class="badge rounded-pill text-bg-light border text-dark fw-normal px-3 py-2"><?= htmlspecialchars(date('d/m/Y', strtotime($meeting['date'])), ENT_QUOTES, 'UTF-8') ?></span></td>
-                            
+                            <td>
+                                <a href="<?= BASE_URL ?>/edit/<?= $meeting['id'] ?>">Editar</a>
+                                <a href="<?= BASE_URL ?>/delete/<?= $meeting['id'] ?>">Remover</a>
+                            </td>
                         </tr>
                     <?php endforeach; ?>
                 </tbody>
